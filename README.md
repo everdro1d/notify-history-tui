@@ -15,7 +15,7 @@ History is stored in `/tmp/notification-history` by default (cleared on shutdown
 
 ## Installation
 
-### Without Nix (manual)
+### Without Nix (manual) (Should work - I haven't tested this as I only use it with Nix)
 
 Requires: Rust toolchain (stable), `dbus-monitor` (part of the `dbus` package).
 
