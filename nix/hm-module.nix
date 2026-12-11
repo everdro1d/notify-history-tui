@@ -178,7 +178,7 @@ in
       fi
     '';
 
-    programs.zsh.initExtra = mkIf cfg.daemon.enable ''
+    programs.zsh.initContent = mkIf cfg.daemon.enable ''
       if (( $+commands[notify-history-ctl] )); then
         source <(notify-history-ctl --generate zsh 2>/dev/null)
       fi
